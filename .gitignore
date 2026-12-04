@@ -24,3 +24,6 @@ dist-ssr
 *.sw?
 
 .env
+supabase/run-once-in-sql-editor.sql
+supabase/run-once-grants.sql
+supabase/run-once-fix-locations.sql

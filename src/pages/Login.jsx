@@ -27,7 +27,7 @@ export default function Login() {
     if (!isNuEmail(email)) return setError(new Error('Please use your @northeastern.edu email.'))
     setBusy(true)
     try {
-      await requestCode(email)
+      await requestCode(email, next)
       setStep('code')
     } catch (err) {
       setError(err)
@@ -82,7 +82,8 @@ export default function Login() {
       ) : (
         <form onSubmit={handleCode} className="space-y-3">
           <p className="text-sm text-gray-600">
-            We sent a code to <strong>{email}</strong>.
+            We emailed <strong>{email}</strong>. Click the sign-in link in that email (open it in this browser), or enter
+            the code if your email has one.
           </p>
           <label className="block text-sm font-medium">
             Code
