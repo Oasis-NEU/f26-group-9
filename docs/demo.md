@@ -36,7 +36,7 @@ The live flow from proposal §11, plus everything to check beforehand. Work thro
 1. **Guest browse.** Open the home page signed out. Point out top-rated campuses ranked by Bayesian score, with review counts.
 2. **Search.** Type "London" (or a program name). Apply a "Social 4+" filter.
 3. **Campus page.** Walk through the overall score, category bars with counts, the **AI summary**, and reviews ("Verified student · Attended Fall 2025", no names).
-4. **Find a match.** Slide Food and Prices up and Social down, and show how the top 3 change, with the "Strong on…" reasons.
+4. **Find a match.** Start at the defaults (Madrid, Thessaloniki, Rome), then slide Dorm and Campus to 5: Oakland and Boston move into the top 3. Point out the "Strong on…" reasons, and that a campus with only 1 review can't top the list on one glowing rating.
 5. **Sign in.** Click *Write a review* and enter your NU email. Optionally show a gmail address being rejected. Enter the code from your email.
 6. **Onboarding.** The campus you came from is preselected. Pick the term and continue.
 7. **Write a review.** Add stars (mark one N/A), a comment and a photo, then submit. The "Your review is being checked" banner appears.
