@@ -1,0 +1,2 @@
+# Netlify: serve the React app for every path so /campus/<slug> etc. survive a refresh
+/*    /index.html   200
